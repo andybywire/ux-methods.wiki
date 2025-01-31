@@ -53,7 +53,7 @@
 - Add page/CTA for installing on phone ([cf. Keith](https://thesession.org/app))
 - Allow people to submit methods; consider [form data API](https://12daysofweb.dev/2022/formdata-api/)
 ## Knowledge Graph
-- TBD
+- Domain model — model graphically (Miro) and with RDF; compare approaches?
 
 ## UI/UX
 - Animating CSS — new properties ([Entry Effects](https://12daysofweb.dev/2024/animating-entry-effects/?utm_source=12daysofweb&utm_medium=email&utm_campaign=day-2-1368), [Starting Style](https://css-tricks.com/almanac/rules/s/starting-style/))
