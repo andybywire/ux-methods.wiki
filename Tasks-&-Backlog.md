@@ -65,7 +65,7 @@
 - Modularize JSON-LD
 - Create Add Resource form & handler ([FormData object (js)](https://gomakethings.com/working-with-forms-with-vanilla-javascript/))
 - Create bookmarklet for LD Resource Type
-- Set default/automatic [creation and updated dates](https://stackoverflow.com/questions/48816172/how-to-create-a-default-creationdate-for-a-document-in-sanity-io) (with __createdAt_, __updatedAt
+- Set default/automatic [creation and updated dates](https://stackoverflow.com/questions/48816172/how-to-create-a-default-creationdate-for-a-document-in-sanity-io) (with `_createdAt_`, `_updatedAt`
 - Integrate quick search into nav bar
 - Come up with a more systematic and intuitive "wrapper" system for article and related content in methods, disciplines, and articles.
 - abstract out global grid and spacing styles? Then more closely modularize the page type specific stuff.
