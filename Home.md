@@ -2,5 +2,3 @@ UX Methods is a community powered, linked data driven knowledge graph for learni
 
 UX Methods is designed to provide a roadmap between and across the practices of user experience design. Its goal is to help UX practitioners arrive at purposeful, high impact user-centered design outcomes.
 
--[ ] checklist?
-- [x] Migrate APIs
